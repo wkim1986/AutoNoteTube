@@ -1,0 +1,28 @@
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# ===== Node & Python =====
+node_modules/
+
+# ===== Build / Cache =====
+dist/
+build/
+.cache/
+
+# ===== Secrets =====
+*.pem
+*.key
+
+# ===== User =====
+temp/
